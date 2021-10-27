@@ -104,7 +104,7 @@ VCS에서 버전 파일들을 관리하고 저장하는 공간을 저장소(repo
 
 ## 1.4 깃의 동작 한눈에 보기
 
-![image](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d60a58d9-64b2-4445-b396-19eb7a18fcc2/Untitled.png)
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d60a58d9-64b2-4445-b396-19eb7a18fcc2/Untitled.png)
 
 - 초기화: 폴더를 깃 저장소로 변경합니다.
 - 커밋: 변경된 코드의 이력을 기록합니다.
